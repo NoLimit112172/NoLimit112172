@@ -1,5 +1,6 @@
 # 吴贤 · Xian Wu
 
+中国科学技术大学 · 电子信息硕士
 
 **[访问个人网站 ↗](https://nolimit112172.github.io/)**
 
